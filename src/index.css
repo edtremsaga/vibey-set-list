@@ -1,0 +1,77 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  /* Enable smooth momentum scrolling on iOS Safari and Chrome */
+  -webkit-overflow-scrolling: touch;
+}
+
+body {
+  font-family: 'Roboto Condensed', sans-serif;
+  background: #000;
+  color: #fff;
+  min-height: 100vh;
+  position: relative;
+  /* Enable smooth momentum scrolling on iOS Safari and Chrome */
+  -webkit-overflow-scrolling: touch;
+  /* Allow vertical scrolling despite React's non-passive touch listeners */
+  touch-action: pan-y;
+}
+
+/* Subtle punk rock texture overlay */
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(255, 0, 0, 0.03) 2px, rgba(255, 0, 0, 0.03) 4px),
+    repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(255, 0, 0, 0.03) 2px, rgba(255, 0, 0, 0.03) 4px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+}
+
+/* Screen reader only - visually hidden but accessible to assistive tech */
+/* Using !important to ensure this works reliably in production builds after minification */
+.sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important; /* Keep for older browser support */
+  clip-path: inset(50%) !important; /* Modern fallback */
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+/* Focusable screen reader content */
+.sr-only-focusable:focus {
+  position: static !important;
+  width: auto !important;
+  height: auto !important;
+  padding: inherit !important;
+  margin: inherit !important;
+  overflow: visible !important;
+  clip: auto !important;
+  clip-path: none !important;
+  white-space: normal !important;
+}
+
+
+
+
+
+
+

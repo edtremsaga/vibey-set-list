@@ -1,0 +1,30 @@
+# Chord Detection POC files - not for production
+src/ChordDisplay.jsx
+src/chordDetection.js
+src/chordDetection.css
+CHORD*.md
+chord-display-mockup.html
+*CHORD*.md
+
+# Node modules
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Environment files
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+
+
